@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:38:47.191Z",
+  "updatedAt": "2026-12-12T11:56:55.915Z",
   "fundCount": 47,
   "summary": {
     "total": 47,
@@ -14,12 +14,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9983108293056047,
+      "samples": 159,
+      "bestSingleR2": 0.998467283476577,
       "bestIndex": "usXBI",
       "bestIndexName": "标普生物科技",
-      "bestBeta": 0.9469094871985032,
-      "multiR2": 0.998438032527314
+      "bestBeta": 0.9470380581508371,
+      "multiR2": 0.998553965777357
     },
     {
       "code": "164906",
@@ -27,12 +27,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.6211553006444608,
+      "samples": 159,
+      "bestSingleR2": 0.6167649330319902,
       "bestIndex": "usKWEB",
       "bestIndexName": "中概互联网",
-      "bestBeta": 0.7122546443701901,
-      "multiR2": 0.6322136454575171
+      "bestBeta": 0.7039469480034796,
+      "multiR2": 0.6297476118987726
     },
     {
       "code": "501312",
@@ -40,12 +40,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 155,
-      "bestSingleR2": 0.8593774506176068,
+      "samples": 157,
+      "bestSingleR2": 0.868356135111302,
       "bestIndex": "usQQQ",
       "bestIndexName": "纳斯达克100",
-      "bestBeta": 1.1853984857027942,
-      "multiR2": 0.8593838254097066
+      "bestBeta": 1.1871005090430915,
+      "multiR2": 0.8683669848096773
     },
     {
       "code": "164824",
@@ -53,12 +53,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9475081384387679,
+      "samples": 159,
+      "bestSingleR2": 0.9443174906081302,
       "bestIndex": "usINDA",
       "bestIndexName": "印度ETF",
-      "bestBeta": 0.8725721061142678,
-      "multiR2": 0.9475236219768939
+      "bestBeta": 0.8610582553020147,
+      "multiR2": 0.9443216384890649
     },
     {
       "code": "160644",
@@ -66,12 +66,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 155,
-      "bestSingleR2": 0.08183654943151619,
+      "samples": 157,
+      "bestSingleR2": 0.08337849870012615,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 0.7062399076148914,
-      "multiR2": 0.08574015082863573
+      "bestBeta": 0.7144179081474303,
+      "multiR2": 0.08888710481594497
     },
     {
       "code": "162415",
@@ -79,12 +79,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9972621798284681,
+      "samples": 159,
+      "bestSingleR2": 0.9973700707874564,
       "bestIndex": "usXLY",
       "bestIndexName": "美国消费",
-      "bestBeta": 0.942456990242234,
-      "multiR2": 0.997289518949558
+      "bestBeta": 0.9448452796340052,
+      "multiR2": 0.9973777617898021
     },
     {
       "code": "161126",
@@ -92,12 +92,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.09192593264082549,
-      "bestIndex": "usSPY",
-      "bestIndexName": "usSPY",
-      "bestBeta": 0.3295306139740435,
-      "multiR2": 0.12104045978847866
+      "samples": 159,
+      "bestSingleR2": 0.10449818589430149,
+      "bestIndex": "usGLD",
+      "bestIndexName": "黄金ETF",
+      "bestBeta": 0.2242130762956171,
+      "multiR2": 0.12671762434389477
     },
     {
       "code": "161128",
@@ -105,12 +105,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9773175994465487,
+      "samples": 159,
+      "bestSingleR2": 0.9781156537266309,
       "bestIndex": "usXLK",
       "bestIndexName": "标普信息科技",
-      "bestBeta": 0.8292605926345179,
-      "multiR2": 0.9778184957356798
+      "bestBeta": 0.8324056670874317,
+      "multiR2": 0.9786074688440052
     },
     {
       "code": "161125",
@@ -118,12 +118,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9980859749588994,
+      "samples": 159,
+      "bestSingleR2": 0.9984034783637525,
       "bestIndex": "usINX",
       "bestIndexName": "标普500",
-      "bestBeta": 0.9470144398836163,
-      "multiR2": 0.9980861687213417
+      "bestBeta": 0.9498911981396191,
+      "multiR2": 0.9984050560445054
     },
     {
       "code": "161130",
@@ -131,12 +131,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9983848660853688,
+      "samples": 159,
+      "bestSingleR2": 0.9985742846529344,
       "bestIndex": "usQQQ",
       "bestIndexName": "纳斯达克100",
-      "bestBeta": 0.9378312262574385,
-      "multiR2": 0.9983976414997279
+      "bestBeta": 0.9399356784632416,
+      "multiR2": 0.9985746254998256
     },
     {
       "code": "501300",
@@ -144,12 +144,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.8865606646654923,
+      "samples": 159,
+      "bestSingleR2": 0.9125272111708513,
       "bestIndex": "usAGG",
       "bestIndexName": "美国综合债券",
-      "bestBeta": 0.666557492366019,
-      "multiR2": 0.8881757215773977
+      "bestBeta": 0.6976730888895414,
+      "multiR2": 0.9141474240281593
     },
     {
       "code": "160140",
@@ -157,12 +157,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9854075317180045,
+      "samples": 159,
+      "bestSingleR2": 0.9858847345801627,
       "bestIndex": "usRWR",
       "bestIndexName": "美国REIT",
-      "bestBeta": 0.9416028383201869,
-      "multiR2": 0.986701807080867
+      "bestBeta": 0.9445505042531455,
+      "multiR2": 0.9875239608217289
     },
     {
       "code": "501225",
@@ -170,12 +170,12 @@
       "category": "us",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9197239802136351,
+      "samples": 159,
+      "bestSingleR2": 0.919878029329807,
       "bestIndex": "usSMH",
       "bestIndexName": "半导体ETF",
-      "bestBeta": 0.8731417087039708,
-      "multiR2": 0.920208750910035
+      "bestBeta": 0.866439593826566,
+      "multiR2": 0.9203759270007896
     },
     {
       "code": "160216",
@@ -183,12 +183,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.538348658484983,
+      "samples": 159,
+      "bestSingleR2": 0.5922532435207757,
       "bestIndex": "usSLV",
       "bestIndexName": "白银ETF",
-      "bestBeta": 0.32670147005406824,
-      "multiR2": 0.5606485830878692
+      "bestBeta": 0.33162711428074443,
+      "multiR2": 0.6103784806673631
     },
     {
       "code": "161116",
@@ -196,12 +196,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9886482100056625,
+      "samples": 159,
+      "bestSingleR2": 0.988886272125041,
       "bestIndex": "usGLD",
       "bestIndexName": "黄金ETF",
-      "bestBeta": 0.925315752455474,
-      "multiR2": 0.9886624543861265
+      "bestBeta": 0.9209628740659606,
+      "multiR2": 0.9888921878745297
     },
     {
       "code": "164701",
@@ -209,12 +209,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9986744718761196,
+      "samples": 159,
+      "bestSingleR2": 0.9988833422010891,
       "bestIndex": "usGLD",
       "bestIndexName": "黄金ETF",
-      "bestBeta": 0.9961714811883564,
-      "multiR2": 0.9986900906639223
+      "bestBeta": 0.9966606090796971,
+      "multiR2": 0.9988942463819217
     },
     {
       "code": "165513",
@@ -222,12 +222,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9888468443749932,
+      "samples": 159,
+      "bestSingleR2": 0.9893616833079383,
       "bestIndex": "usGLD",
       "bestIndexName": "黄金ETF",
-      "bestBeta": 0.9539758901569144,
-      "multiR2": 0.9889566626767562
+      "bestBeta": 0.9528922442852255,
+      "multiR2": 0.9894491449555084
     },
     {
       "code": "160719",
@@ -235,12 +235,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9229045549781276,
+      "samples": 159,
+      "bestSingleR2": 0.9221920981900298,
       "bestIndex": "usGLD",
       "bestIndexName": "黄金ETF",
-      "bestBeta": 0.8843939604955326,
-      "multiR2": 0.9231183191214852
+      "bestBeta": 0.8691700615471776,
+      "multiR2": 0.9222756530306178
     },
     {
       "code": "161815",
@@ -248,12 +248,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 155,
-      "bestSingleR2": 0.6184160370497314,
+      "samples": 157,
+      "bestSingleR2": 0.6211116638586718,
       "bestIndex": "usBCI",
       "bestIndexName": "商品ETF",
-      "bestBeta": 0.7401411971465701,
-      "multiR2": 0.6212318068314568
+      "bestBeta": 0.7406781977220311,
+      "multiR2": 0.6237480141879049
     },
     {
       "code": "163208",
@@ -261,12 +261,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9550211677419814,
+      "samples": 159,
+      "bestSingleR2": 0.9559917908424574,
       "bestIndex": "usXLE",
       "bestIndexName": "能源ETF",
-      "bestBeta": 0.9953834766137777,
-      "multiR2": 0.9892801626272323
+      "bestBeta": 0.9871768163386573,
+      "multiR2": 0.9893560066798438
     },
     {
       "code": "501018",
@@ -274,12 +274,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.8766843764907807,
+      "samples": 159,
+      "bestSingleR2": 0.8683437723896732,
       "bestIndex": "usBNO",
       "bestIndexName": "布伦特原油",
-      "bestBeta": 0.710451958757727,
-      "multiR2": 0.8841879423608583
+      "bestBeta": 0.6933252201924859,
+      "multiR2": 0.8768745637626697
     },
     {
       "code": "161129",
@@ -287,12 +287,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9153802895374411,
+      "samples": 159,
+      "bestSingleR2": 0.9106586259905279,
       "bestIndex": "usUSO",
       "bestIndexName": "原油ETF",
-      "bestBeta": 0.7585425868052574,
-      "multiR2": 0.9156340624198518
+      "bestBeta": 0.7531086834248079,
+      "multiR2": 0.9108628267247258
     },
     {
       "code": "160723",
@@ -300,12 +300,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.924061275451693,
+      "samples": 159,
+      "bestSingleR2": 0.9190036768659151,
       "bestIndex": "usUSO",
       "bestIndexName": "原油ETF",
-      "bestBeta": 0.7380985318224174,
-      "multiR2": 0.9240932404956432
+      "bestBeta": 0.7335787950933874,
+      "multiR2": 0.9190134139001336
     },
     {
       "code": "162719",
@@ -313,12 +313,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.97273762579415,
+      "samples": 159,
+      "bestSingleR2": 0.971594378141552,
       "bestIndex": "usXOP",
       "bestIndexName": "石油天然气上游",
-      "bestBeta": 0.9272539315726035,
-      "multiR2": 0.9751576718960995
+      "bestBeta": 0.9260841495378401,
+      "multiR2": 0.9741704297211949
     },
     {
       "code": "162411",
@@ -326,12 +326,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9984016537521304,
+      "samples": 159,
+      "bestSingleR2": 0.9984371894743314,
       "bestIndex": "usXOP",
       "bestIndexName": "石油天然气上游",
-      "bestBeta": 0.956260704499268,
-      "multiR2": 0.9984045051253424
+      "bestBeta": 0.9543518512273564,
+      "multiR2": 0.9984506167052993
     },
     {
       "code": "160416",
@@ -339,12 +339,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 158,
-      "bestSingleR2": 0.9638239909670854,
+      "samples": 159,
+      "bestSingleR2": 0.9633869789548453,
       "bestIndex": "usIXC",
       "bestIndexName": "全球能源ETF",
-      "bestBeta": 0.83228481145211,
-      "multiR2": 0.9642843131769587
+      "bestBeta": 0.8265207651199924,
+      "multiR2": 0.9635789693494137
     },
     {
       "code": "501303",
@@ -352,12 +352,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.341252805949545,
+      "samples": 158,
+      "bestSingleR2": 0.33549950492677594,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 0.6285454893499224,
-      "multiR2": 0.46839860479605333
+      "bestBeta": 0.6195248551489695,
+      "multiR2": 0.46666540361044817
     },
     {
       "code": "161124",
@@ -365,12 +365,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.3139581612626079,
+      "samples": 158,
+      "bestSingleR2": 0.30885598175254914,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 0.6153225614847544,
-      "multiR2": 0.4048218301344042
+      "bestBeta": 0.6057329959429284,
+      "multiR2": 0.40305305199240793
     },
     {
       "code": "160322",
@@ -384,12 +384,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.40480287180870045,
+      "samples": 158,
+      "bestSingleR2": 0.39742357964245145,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 0.7535387038957182,
-      "multiR2": 0.4750712296113011
+      "bestBeta": 0.7434421726586374,
+      "multiR2": 0.47058265699462964
     },
     {
       "code": "501310",
@@ -397,12 +397,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.2906555708783174,
+      "samples": 158,
+      "bestSingleR2": 0.28511421053975705,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.3669137873390447,
-      "multiR2": 0.3687341501536793
+      "bestBeta": 0.35869878114693476,
+      "multiR2": 0.36320442040290657
     },
     {
       "code": "501302",
@@ -410,12 +410,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.4337102704884165,
+      "samples": 158,
+      "bestSingleR2": 0.42352413710441705,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 0.6142123265098031,
-      "multiR2": 0.4468669260181344
+      "bestBeta": 0.6005981354318647,
+      "multiR2": 0.435078351525378
     },
     {
       "code": "501307",
@@ -423,12 +423,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.18920904051332776,
+      "samples": 158,
+      "bestSingleR2": 0.18430083965311395,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.3030204243260388,
-      "multiR2": 0.19008071921430914
+      "bestBeta": 0.2976006432093614,
+      "multiR2": 0.1847266401979486
     },
     {
       "code": "501306",
@@ -436,12 +436,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.26030102780695585,
+      "samples": 158,
+      "bestSingleR2": 0.2496902045637034,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.35611744939299017,
-      "multiR2": 0.3183791250078365
+      "bestBeta": 0.34531771375557735,
+      "multiR2": 0.3063859141728237
     },
     {
       "code": "160717",
@@ -449,12 +449,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.4684066211257625,
+      "samples": 158,
+      "bestSingleR2": 0.46009066444568847,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.6750923400611128,
-      "multiR2": 0.4716148527238858
+      "bestBeta": 0.661184062326466,
+      "multiR2": 0.4635846133948833
     },
     {
       "code": "501311",
@@ -462,12 +462,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.45611731429642566,
+      "samples": 158,
+      "bestSingleR2": 0.4538951859983804,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 1.000637281217866,
-      "multiR2": 0.4727230514360291
+      "bestBeta": 0.9873137957819001,
+      "multiR2": 0.4721457724165482
     },
     {
       "code": "501301",
@@ -475,12 +475,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.44811154223608374,
+      "samples": 158,
+      "bestSingleR2": 0.44064765005023043,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.7132639701760897,
-      "multiR2": 0.45193997703056976
+      "bestBeta": 0.6988132813945518,
+      "multiR2": 0.4447871296490119
     },
     {
       "code": "164705",
@@ -488,12 +488,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.43393436125511775,
+      "samples": 158,
+      "bestSingleR2": 0.42270889952677115,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 0.6001520348833606,
-      "multiR2": 0.4473905950842946
+      "bestBeta": 0.5863693950554303,
+      "multiR2": 0.43445914275128816
     },
     {
       "code": "161831",
@@ -501,12 +501,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.45395716315651924,
+      "samples": 158,
+      "bestSingleR2": 0.4470253549230586,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.7300404363697175,
-      "multiR2": 0.46661830843503993
+      "bestBeta": 0.7162492248401229,
+      "multiR2": 0.46027480533457843
     },
     {
       "code": "501305",
@@ -514,12 +514,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.26077697159394186,
+      "samples": 158,
+      "bestSingleR2": 0.2500353478881684,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.35648109316941956,
-      "multiR2": 0.318922851678918
+      "bestBeta": 0.34559009815238095,
+      "multiR2": 0.3068311889616345
     },
     {
       "code": "160924",
@@ -527,12 +527,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.4355263104988717,
+      "samples": 158,
+      "bestSingleR2": 0.42467617507424793,
       "bestIndex": "usMCHI",
       "bestIndexName": "MSCI中国ETF",
-      "bestBeta": 0.6090093598797313,
-      "multiR2": 0.44899472418572384
+      "bestBeta": 0.5951833621522997,
+      "multiR2": 0.43654028098976216
     },
     {
       "code": "501025",
@@ -540,12 +540,12 @@
       "category": "hk",
       "status": "done",
       "lag": 0,
-      "samples": 156,
-      "bestSingleR2": 0.2874430071209716,
+      "samples": 158,
+      "bestSingleR2": 0.2533885504877992,
       "bestIndex": "usFXI",
       "bestIndexName": "中国大盘股ETF",
-      "bestBeta": 0.45475498088127664,
-      "multiR2": 0.4484066984057884
+      "bestBeta": 0.4272049878515492,
+      "multiR2": 0.41352288641396884
     },
     {
       "code": "161226",
@@ -553,12 +553,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 159,
-      "bestSingleR2": 0.6009812934308587,
+      "samples": 160,
+      "bestSingleR2": 0.6247315515845668,
       "bestIndex": "sh518880",
       "bestIndexName": "黄金ETF",
-      "bestBeta": 1.3436793020678135,
-      "multiR2": 0.6363094974791801
+      "bestBeta": 1.3765323438767094,
+      "multiR2": 0.6575433827168381
     },
     {
       "code": "161217",
@@ -566,12 +566,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 159,
-      "bestSingleR2": 0.16286518626279167,
+      "samples": 160,
+      "bestSingleR2": 0.14397853365752256,
       "bestIndex": "usSLV",
       "bestIndexName": "白银ETF",
-      "bestBeta": 0.24807378826237264,
-      "multiR2": 0.1631710384992574
+      "bestBeta": 0.22599484059328384,
+      "multiR2": 0.1444546662680508
     },
     {
       "code": "161715",
@@ -579,12 +579,12 @@
       "category": "cm",
       "status": "done",
       "lag": 0,
-      "samples": 159,
-      "bestSingleR2": 0.11862323132799979,
+      "samples": 160,
+      "bestSingleR2": 0.09961176434530006,
       "bestIndex": "usSLV",
       "bestIndexName": "白银ETF",
-      "bestBeta": 0.1730303754035611,
-      "multiR2": 0.11938491983672839
+      "bestBeta": 0.1551266394660905,
+      "multiR2": 0.10065591267877516
     },
     {
       "code": "161725",
@@ -593,11 +593,11 @@
       "status": "done",
       "lag": 0,
       "samples": 179,
-      "bestSingleR2": 0.035231706132276885,
-      "bestIndex": "sh000300",
-      "bestIndexName": "沪深300",
-      "bestBeta": 0.25015672053503407,
-      "multiR2": 0.03604419350804999
+      "bestSingleR2": 0.02461851397417858,
+      "bestIndex": "sh000016",
+      "bestIndexName": "sh000016",
+      "bestBeta": 0.25651516810140174,
+      "multiR2": 0.026147412445122753
     },
     {
       "code": "161032",
@@ -606,11 +606,11 @@
       "status": "done",
       "lag": 0,
       "samples": 179,
-      "bestSingleR2": 0.009782962948426066,
+      "bestSingleR2": 0.006645736953013737,
       "bestIndex": "sz399998",
       "bestIndexName": "中证煤炭",
-      "bestBeta": 0.09353610771616995,
-      "multiR2": 0.013041956917426045
+      "bestBeta": 0.07724795222296925,
+      "multiR2": 0.009693777300925688
     }
   ]
 }
