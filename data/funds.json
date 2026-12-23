@@ -8,12 +8,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.00%",
       "benchmark": "usXBI",
-      "officialNav": 2.0631,
-      "navDate": "2026-12-21"
+      "officialNav": 2.0322,
+      "navDate": "2026-12-22"
     },
     {
       "code": "164906",
@@ -23,12 +23,12 @@
       "category": "us",
       "quota": "开放",
       "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "usKWEB",
-      "officialNav": 0.7961,
-      "navDate": "2026-12-21"
+      "officialNav": 0.7879,
+      "navDate": "2026-12-22"
     },
     {
       "code": "501312",
@@ -36,9 +36,9 @@
       "name": "海外科技LOF",
       "tq": "sh501312",
       "category": "us",
-      "quota": "限20",
-      "purchaseLimit": 20,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quota": "暂停",
+      "purchaseLimit": 0,
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.20%",
       "benchmark": [
@@ -55,8 +55,8 @@
           "w": 0.1
         }
       ],
-      "officialNav": 2.1968,
-      "navDate": "2026-12-21"
+      "officialNav": 2.1399,
+      "navDate": "2026-12-22"
     },
     {
       "code": "164824",
@@ -66,12 +66,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "usINDA",
-      "officialNav": 1.3611,
-      "navDate": "2026-12-21"
+      "officialNav": 1.3519,
+      "navDate": "2026-12-22"
     },
     {
       "code": "160644",
@@ -81,12 +81,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "1.50%",
       "benchmark": "usMCHI",
-      "officialNav": 1.3514,
-      "navDate": "2026-12-21"
+      "officialNav": 1.3122,
+      "navDate": "2026-12-22"
     },
     {
       "code": "162415",
@@ -94,14 +94,14 @@
       "name": "美国消费LOF",
       "tq": "sz162415",
       "category": "us",
-      "quota": "限1千",
-      "purchaseLimit": 1000,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quota": "暂停",
+      "purchaseLimit": 0,
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "usXLY",
-      "officialNav": 2.852,
-      "navDate": "2026-12-21"
+      "officialNav": 2.862,
+      "navDate": "2026-12-22"
     },
     {
       "code": "161126",
@@ -111,12 +111,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.00%",
       "benchmark": "usRSPH",
-      "officialNav": 2.2783,
-      "navDate": "2026-12-21"
+      "officialNav": 2.2813,
+      "navDate": "2026-12-22"
     },
     {
       "code": "161128",
@@ -126,12 +126,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.00%",
       "benchmark": "usXLK",
-      "officialNav": 6.063,
-      "navDate": "2026-12-21"
+      "officialNav": 5.9442,
+      "navDate": "2026-12-22"
     },
     {
       "code": "161125",
@@ -141,12 +141,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "usINX",
-      "officialNav": 2.9958,
-      "navDate": "2026-12-21"
+      "officialNav": 2.9828,
+      "navDate": "2026-12-22"
     },
     {
       "code": "161130",
@@ -156,12 +156,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.60%",
       "benchmark": "usQQQ",
-      "officialNav": 4.1937,
-      "navDate": "2026-12-21"
+      "officialNav": 4.1398,
+      "navDate": "2026-12-22"
     },
     {
       "code": "501300",
@@ -171,12 +171,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "0.80%",
       "rfee": "1.50%",
       "benchmark": "usAGG",
-      "officialNav": 0.9225,
-      "navDate": "2026-12-21"
+      "officialNav": 0.9219,
+      "navDate": "2026-12-22"
     },
     {
       "code": "160140",
@@ -186,12 +186,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.00%",
       "benchmark": "usRWR",
-      "officialNav": 1.4183,
-      "navDate": "2026-12-21"
+      "officialNav": 1.4273,
+      "navDate": "2026-12-22"
     },
     {
       "code": "501225",
@@ -201,12 +201,12 @@
       "category": "us",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "1.50%",
       "benchmark": "usSMH",
-      "officialNav": 2.4855,
-      "navDate": "2026-12-21"
+      "officialNav": 2.3774,
+      "navDate": "2026-12-22"
     },
     {
       "code": "160216",
@@ -216,7 +216,7 @@
       "category": "cm",
       "quota": "限30万",
       "purchaseLimit": 300000,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "1.50%",
       "benchmark": [
@@ -249,8 +249,8 @@
           "w": 0.038
         }
       ],
-      "officialNav": 0.538,
-      "navDate": "2026-12-21"
+      "officialNav": 0.54,
+      "navDate": "2026-12-22"
     },
     {
       "code": "161116",
@@ -260,12 +260,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "0%",
       "rfee": "1.50%",
       "benchmark": "sh518880",
-      "officialNav": 1.3285,
-      "navDate": "2026-12-21"
+      "officialNav": 1.3213,
+      "navDate": "2026-12-22"
     },
     {
       "code": "164701",
@@ -275,12 +275,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "0.80%",
       "rfee": "1.50%",
       "benchmark": "usGLD",
-      "officialNav": 1.383,
-      "navDate": "2026-12-21"
+      "officialNav": 1.376,
+      "navDate": "2026-12-22"
     },
     {
       "code": "165513",
@@ -290,12 +290,12 @@
       "category": "cm",
       "quota": "开放",
       "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.60%",
       "rfee": "1.50%",
       "benchmark": "usGLD",
-      "officialNav": 0.8194,
-      "navDate": "2026-12-21"
+      "officialNav": 0.8141,
+      "navDate": "2026-12-22"
     },
     {
       "code": "160719",
@@ -305,12 +305,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "sh518880",
-      "officialNav": 1.597,
-      "navDate": "2026-12-21"
+      "officialNav": 1.587,
+      "navDate": "2026-12-22"
     },
     {
       "code": "161815",
@@ -320,7 +320,7 @@
       "category": "cm",
       "quota": "开放",
       "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.60%",
       "rfee": "1.50%",
       "benchmark": [
@@ -365,8 +365,8 @@
           "w": 0.053
         }
       ],
-      "officialNav": 1.01,
-      "navDate": "2026-12-21"
+      "officialNav": 1.015,
+      "navDate": "2026-12-22"
     },
     {
       "code": "163208",
@@ -376,12 +376,12 @@
       "category": "cm",
       "quota": "开放",
       "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "1.50%",
       "benchmark": "usXLE",
-      "officialNav": 1.322,
-      "navDate": "2026-12-21"
+      "officialNav": 1.344,
+      "navDate": "2026-12-22"
     },
     {
       "code": "501018",
@@ -391,7 +391,7 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": [
@@ -404,8 +404,8 @@
           "w": 0.4
         }
       ],
-      "officialNav": 1.9186,
-      "navDate": "2026-12-21"
+      "officialNav": 1.9727,
+      "navDate": "2026-12-22"
     },
     {
       "code": "161129",
@@ -415,12 +415,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "usUSO",
-      "officialNav": 1.8157,
-      "navDate": "2026-12-21"
+      "officialNav": 1.8741,
+      "navDate": "2026-12-22"
     },
     {
       "code": "160723",
@@ -430,12 +430,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "usUSO",
-      "officialNav": 2.183,
-      "navDate": "2026-12-21"
+      "officialNav": 2.2454,
+      "navDate": "2026-12-22"
     },
     {
       "code": "162719",
@@ -445,12 +445,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "usXOP",
-      "officialNav": 2.813,
-      "navDate": "2026-12-21"
+      "officialNav": 2.8629,
+      "navDate": "2026-12-22"
     },
     {
       "code": "162411",
@@ -460,12 +460,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "1.50%",
       "benchmark": "usXOP",
-      "officialNav": 0.8426,
-      "navDate": "2026-12-21"
+      "officialNav": 0.8588,
+      "navDate": "2026-12-22"
     },
     {
       "code": "160416",
@@ -475,12 +475,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.20%",
       "benchmark": "usIXC",
-      "officialNav": 2.1068,
-      "navDate": "2026-12-21"
+      "officialNav": 2.134,
+      "navDate": "2026-12-22"
     },
     {
       "code": "501303",
@@ -490,12 +490,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.60%",
       "benchmark": "hkHSMI",
-      "officialNav": 0.8171,
-      "navDate": "2026-12-22"
+      "officialNav": 0.8199,
+      "navDate": "2026-12-23"
     },
     {
       "code": "161124",
@@ -505,12 +505,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.00%",
       "benchmark": "hkHSSI",
-      "officialNav": 0.7629,
-      "navDate": "2026-12-22"
+      "officialNav": 0.7647,
+      "navDate": "2026-12-23"
     },
     {
       "code": "160322",
@@ -520,12 +520,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.50%",
       "benchmark": "hkHSCI",
-      "officialNav": 0.8722,
-      "navDate": "2026-12-22"
+      "officialNav": 0.8806,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501021",
@@ -535,12 +535,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.20%",
       "benchmark": "usMCHI",
-      "officialNav": 1.1788,
-      "navDate": "2026-12-22"
+      "officialNav": 1.1828,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501310",
@@ -550,12 +550,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.90%",
       "benchmark": "usFXI",
-      "officialNav": 1.3371,
-      "navDate": "2026-12-22"
+      "officialNav": 1.3461,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501302",
@@ -565,12 +565,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.60%",
       "benchmark": "usMCHI",
-      "officialNav": 1.0046,
-      "navDate": "2026-12-22"
+      "officialNav": 1.0203,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501307",
@@ -578,14 +578,14 @@
       "name": "银河高股息LOF",
       "tq": "sh501307",
       "category": "hk",
-      "quota": "开放",
-      "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quota": "暂停",
+      "purchaseLimit": 0,
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.00%",
       "rfee": "0.68%",
       "benchmark": "usFXI",
-      "officialNav": 1.2092,
-      "navDate": "2026-12-22"
+      "officialNav": 1.2149,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501306",
@@ -595,12 +595,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "0.00%",
       "rfee": "0.60%",
       "benchmark": "usFXI",
-      "officialNav": 1.1908,
-      "navDate": "2026-12-22"
+      "officialNav": 1.2022,
+      "navDate": "2026-12-23"
     },
     {
       "code": "160717",
@@ -610,12 +610,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.95%",
       "benchmark": "usMCHI",
-      "officialNav": 0.6523,
-      "navDate": "2026-12-22"
+      "officialNav": 0.6625,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501311",
@@ -625,12 +625,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.90%",
       "benchmark": "usMCHI",
-      "officialNav": 0.7611,
-      "navDate": "2026-12-22"
+      "officialNav": 0.7739,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501301",
@@ -640,12 +640,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.90%",
       "benchmark": "usMCHI",
-      "officialNav": 1.0739,
-      "navDate": "2026-12-22"
+      "officialNav": 1.0944,
+      "navDate": "2026-12-23"
     },
     {
       "code": "164705",
@@ -655,12 +655,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.00%",
       "benchmark": "usMCHI",
-      "officialNav": 0.9967,
-      "navDate": "2026-12-22"
+      "officialNav": 1.012,
+      "navDate": "2026-12-23"
     },
     {
       "code": "161831",
@@ -668,14 +668,14 @@
       "name": "恒生国企LOF",
       "tq": "sz161831",
       "category": "hk",
-      "quota": "开放",
-      "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quota": "暂停",
+      "purchaseLimit": 0,
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.20%",
       "benchmark": "usMCHI",
-      "officialNav": 0.6378,
-      "navDate": "2026-12-22"
+      "officialNav": 0.6479,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501305",
@@ -685,12 +685,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.60%",
       "benchmark": "usFXI",
-      "officialNav": 1.2358,
-      "navDate": "2026-12-22"
+      "officialNav": 1.2476,
+      "navDate": "2026-12-23"
     },
     {
       "code": "160924",
@@ -700,12 +700,12 @@
       "category": "hk",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "1.20%",
       "benchmark": "usMCHI",
-      "officialNav": 0.8782,
-      "navDate": "2026-12-22"
+      "officialNav": 0.8916,
+      "navDate": "2026-12-23"
     },
     {
       "code": "501025",
@@ -713,14 +713,14 @@
       "name": "香港银行LOF",
       "tq": "sh501025",
       "category": "hk",
-      "quota": "开放",
-      "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quota": "暂停",
+      "purchaseLimit": 0,
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.20%",
       "rfee": "0.90%",
       "benchmark": "usFXI",
-      "officialNav": 1.838,
-      "navDate": "2026-12-22"
+      "officialNav": 1.8574,
+      "navDate": "2026-12-23"
     },
     {
       "code": "161226",
@@ -730,12 +730,12 @@
       "category": "cm",
       "quota": "暂停",
       "purchaseLimit": 0,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "0.50%",
       "benchmark": "nf_AG0",
-      "officialNav": 1.129,
-      "navDate": "2026-12-22"
+      "officialNav": 1.1076,
+      "navDate": "2026-12-23"
     },
     {
       "code": "161217",
@@ -745,12 +745,12 @@
       "category": "cm",
       "quota": "开放",
       "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "0.50%",
       "benchmark": "sh000945",
-      "officialNav": 1.8487,
-      "navDate": "2026-12-22"
+      "officialNav": 1.8405,
+      "navDate": "2026-12-23"
     },
     {
       "code": "161715",
@@ -760,12 +760,12 @@
       "category": "cm",
       "quota": "开放",
       "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "0.50%",
       "benchmark": "sh000066",
-      "officialNav": 1.939,
-      "navDate": "2026-12-22"
+      "officialNav": 1.9234,
+      "navDate": "2026-12-23"
     },
     {
       "code": "161725",
@@ -775,12 +775,12 @@
       "category": "cn",
       "quota": "限50万",
       "purchaseLimit": 500000,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "0.50%",
       "benchmark": "sh000852",
-      "officialNav": 0.6235,
-      "navDate": "2026-12-22"
+      "officialNav": 0.6216,
+      "navDate": "2026-12-23"
     },
     {
       "code": "161032",
@@ -790,12 +790,12 @@
       "category": "cn",
       "quota": "开放",
       "purchaseLimit": null,
-      "quotaUpdatedAt": "2026-12-22T18:46:56.740Z",
+      "quotaUpdatedAt": "2026-12-23T18:41:03.861Z",
       "fee": "1.50%",
       "rfee": "0.50%",
       "benchmark": "sz399998",
-      "officialNav": 2.221,
-      "navDate": "2026-12-22"
+      "officialNav": 2.231,
+      "navDate": "2026-12-23"
     }
   ],
   "indexNames": {
@@ -849,5 +849,5 @@
     "csi931573": "港股通科技指数",
     "csi930839": "港股通高股息精选"
   },
-  "updatedAt": "2026-12-22T18:46:56.740Z"
+  "updatedAt": "2026-12-23T18:41:03.861Z"
 }
