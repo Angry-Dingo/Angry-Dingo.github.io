@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T09:11:00.588Z",
+  "updatedAt": "2026-12-28T12:54:44.208Z",
   "totalFunds": 22,
   "results": {
     "160322": {
       "status": "done",
-      "samples": 19,
+      "samples": 18,
       "reportDate": "",
       "availableStocks": 30,
       "totalStocks": 30,
@@ -220,15 +220,15 @@
           "simpleWeight": 0.04164247200331812
         }
       ],
-      "regressionR2": 0.2679762806886046,
-      "constrainedR2": 0.05695189860853722,
+      "regressionR2": 0.23012620796524286,
+      "constrainedR2": -0.09551236699936294,
       "constrainedWeights": [
         {
           "tq": "hk00005",
           "code": "00005",
           "name": "汇丰控股",
           "publishedPct": null,
-          "finalWeight": 0.002105523850020139
+          "finalWeight": 0.0009616219631849201
         },
         {
           "tq": "hk00981",
@@ -242,49 +242,49 @@
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": null,
-          "finalWeight": 0.00885071942783722
+          "finalWeight": 0.03382768861230484
         },
         {
           "tq": "hk02423",
           "code": "02423",
           "name": "贝壳-W",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.034335217027858196
         },
         {
           "tq": "hk01801",
           "code": "01801",
           "name": "信达生物",
           "publishedPct": null,
-          "finalWeight": 0.004729782994863189
+          "finalWeight": 0.09258790562416847
         },
         {
           "tq": "hk00883",
           "code": "00883",
           "name": "中国海洋石油",
           "publishedPct": null,
-          "finalWeight": 0.1364895905432923
+          "finalWeight": 0.05554073867664207
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": null,
-          "finalWeight": 0.013543216953976013
+          "finalWeight": 0.05164149435808657
         },
         {
           "tq": "hk02015",
           "code": "02015",
           "name": "理想汽车-W",
           "publishedPct": null,
-          "finalWeight": 0.03671477909443757
+          "finalWeight": 0
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": null,
-          "finalWeight": 0.11038278004022795
+          "finalWeight": 0.07252973642794644
         },
         {
           "tq": "hk00012",
@@ -305,112 +305,112 @@
           "code": "00005",
           "name": "汇丰控股",
           "publishedPct": 8.51,
-          "finalWeight": 0.0021055136850082453
+          "finalWeight": 0.0009616243009231069
         },
         {
           "tq": "hk01347",
           "code": "01347",
           "name": "华虹宏力",
           "publishedPct": 7.44,
-          "finalWeight": 0.02984504725801154
+          "finalWeight": 0
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": 6.41,
-          "finalWeight": 0.008850723895581718
+          "finalWeight": 0.03382769774120484
         },
         {
           "tq": "hk00883",
           "code": "00883",
           "name": "中国海洋石油",
           "publishedPct": 6.09,
-          "finalWeight": 0.13648958741091766
+          "finalWeight": 0.05554073503265547
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": 5.27,
-          "finalWeight": 0.11038282817162545
+          "finalWeight": 0.07252973967800651
         },
         {
           "tq": "hk02319",
           "code": "02319",
           "name": "蒙牛乳业",
           "publishedPct": 5.11,
-          "finalWeight": 0
+          "finalWeight": 0.24687928728366815
         },
         {
           "tq": "hk01024",
           "code": "01024",
           "name": "快手-W",
           "publishedPct": 4.89,
-          "finalWeight": 0.008109404529987468
+          "finalWeight": 0
         },
         {
           "tq": "hk02423",
           "code": "02423",
           "name": "贝壳-W",
           "publishedPct": 4.5,
-          "finalWeight": 0
+          "finalWeight": 0.034335224351263724
         },
         {
           "tq": "hk02015",
           "code": "02015",
           "name": "理想汽车-W",
           "publishedPct": 4.41,
-          "finalWeight": 0.03671481480090871
+          "finalWeight": 0
         },
         {
           "tq": "hk00883",
           "code": "00883",
           "name": "中国海洋石油",
           "publishedPct": 7.11,
-          "finalWeight": 0.13648958041617268
+          "finalWeight": 0.05554073487677413
         },
         {
           "tq": "hk00005",
           "code": "00005",
           "name": "汇丰控股",
           "publishedPct": 7.02,
-          "finalWeight": 0.0021055323259749556
+          "finalWeight": 0.0009616245984958786
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": 6.6,
-          "finalWeight": 0.008850749818855627
+          "finalWeight": 0.03382769769914748
         },
         {
           "tq": "hk02015",
           "code": "02015",
           "name": "理想汽车-W",
           "publishedPct": 5.93,
-          "finalWeight": 0.03671482348013548
+          "finalWeight": 0
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": 5.39,
-          "finalWeight": 0.013543290901452936
+          "finalWeight": 0.05164149900538005
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": 5.3,
-          "finalWeight": 0.11038284401598226
+          "finalWeight": 0.07252973274228917
         },
         {
           "tq": "hk01299",
           "code": "01299",
           "name": "友邦保险",
           "publishedPct": 5.2,
-          "finalWeight": 0.03828586946706994
+          "finalWeight": 0
         },
         {
           "tq": "hk00981",
@@ -431,7 +431,7 @@
           "code": "02099",
           "name": "中国黄金国际",
           "publishedPct": 5.02,
-          "finalWeight": 0.008312996917660754
+          "finalWeight": 0
         }
       ]
     },
@@ -653,50 +653,50 @@
           "simpleWeight": 0.020409624749355485
         }
       ],
-      "regressionR2": 0.9466497788861424,
-      "constrainedR2": 0.7313683728206494,
+      "regressionR2": 0.9456130904935041,
+      "constrainedR2": 0.38990624727461576,
       "constrainedWeights": [
         {
           "tq": "usNVDA",
           "code": "NVDA",
           "name": "英伟达",
           "publishedPct": null,
-          "finalWeight": 0.06063709173384507
+          "finalWeight": 0.08864221527789352
         },
         {
           "tq": "usMU",
           "code": "MU",
           "name": "美光科技",
           "publishedPct": null,
-          "finalWeight": 0.03870483910673807
+          "finalWeight": 0.02709976330644567
         },
         {
           "tq": "usSNDK",
           "code": "SNDK",
           "name": "闪迪",
           "publishedPct": null,
-          "finalWeight": 0.04318735782135414
+          "finalWeight": 0.01812874740085617
         },
         {
           "tq": "usTSM",
           "code": "TSM",
           "name": "台积电",
           "publishedPct": null,
-          "finalWeight": 0.03772109289790074
+          "finalWeight": 0.05395435952912251
         },
         {
           "tq": "hk00992",
           "code": "00992",
           "name": "联想集团",
           "publishedPct": null,
-          "finalWeight": 0.0014385059031527352
+          "finalWeight": 0
         },
         {
           "tq": "usAMD",
           "code": "AMD",
           "name": "超威半导体",
           "publishedPct": null,
-          "finalWeight": 0.035604974788532584
+          "finalWeight": 0.07353191314925271
         },
         {
           "tq": "hk01888",
@@ -710,35 +710,35 @@
           "code": "INTC",
           "name": "英特尔",
           "publishedPct": null,
-          "finalWeight": 0.05858854960651956
+          "finalWeight": 0.071379407166875
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": null,
-          "finalWeight": 0.01731129404006331
+          "finalWeight": 0.003099817462662393
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": null,
-          "finalWeight": 0.025429466897426863
+          "finalWeight": 0.01946451214390376
         },
         {
           "tq": "usMU",
           "code": "MU",
           "name": "美光科技",
           "publishedPct": 10.64,
-          "finalWeight": 0.03870475509706725
+          "finalWeight": 0.02709985579683729
         },
         {
           "tq": "usSNDK",
           "code": "SNDK",
           "name": "闪迪",
           "publishedPct": 10.54,
-          "finalWeight": 0.04318734074502293
+          "finalWeight": 0.01812884394111015
         },
         {
           "tq": "hk01888",
@@ -752,7 +752,7 @@
           "code": "00992",
           "name": "联想集团",
           "publishedPct": 9.35,
-          "finalWeight": 0.0014385045478594381
+          "finalWeight": 0
         },
         {
           "tq": "hk00148",
@@ -766,111 +766,111 @@
           "code": "03690",
           "name": "美团-W",
           "publishedPct": 7.23,
-          "finalWeight": 0.025429468055072662
+          "finalWeight": 0.019464510134551572
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": 6.87,
-          "finalWeight": 0.017311292780159554
+          "finalWeight": 0.0030998145145106504
         },
         {
           "tq": "usNVDA",
           "code": "NVDA",
           "name": "英伟达",
           "publishedPct": 5.69,
-          "finalWeight": 0.06063703487872236
+          "finalWeight": 0.08864229973115574
         },
         {
           "tq": "usTSM",
           "code": "TSM",
           "name": "台积电",
           "publishedPct": 5.01,
-          "finalWeight": 0.037721117320982406
+          "finalWeight": 0.053954422155434695
         },
         {
           "tq": "usAMD",
           "code": "AMD",
           "name": "超威半导体",
           "publishedPct": 3.53,
-          "finalWeight": 0.03560503669804203
+          "finalWeight": 0.07353197282176405
         },
         {
           "tq": "usTSM",
           "code": "TSM",
           "name": "台积电",
           "publishedPct": 9.09,
-          "finalWeight": 0.03772114551997271
+          "finalWeight": 0.05395441049953999
         },
         {
           "tq": "usNVDA",
           "code": "NVDA",
           "name": "英伟达",
           "publishedPct": 9.05,
-          "finalWeight": 0.06063713790067257
+          "finalWeight": 0.08864227566853139
         },
         {
           "tq": "usSNDK",
           "code": "SNDK",
           "name": "闪迪",
           "publishedPct": 8.57,
-          "finalWeight": 0.043187461955867056
+          "finalWeight": 0.018128789112716162
         },
         {
           "tq": "usMU",
           "code": "MU",
           "name": "美光科技",
           "publishedPct": 7.49,
-          "finalWeight": 0.038704923724155516
+          "finalWeight": 0.02709979973770539
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": 6.58,
-          "finalWeight": 0.019463001556813964
+          "finalWeight": 0
         },
         {
           "tq": "usGOOGL",
           "code": "GOOGL",
           "name": "谷歌-A",
           "publishedPct": 5.69,
-          "finalWeight": 0.043427515933728296
+          "finalWeight": 0.03547123205162608
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": 4.69,
-          "finalWeight": 0.017311285800001835
+          "finalWeight": 0.003099819697140522
         },
         {
           "tq": "hk00883",
           "code": "00883",
           "name": "中国海洋石油",
           "publishedPct": 3.96,
-          "finalWeight": 0.05584961789335848
+          "finalWeight": 0.02460531556035215
         },
         {
           "tq": "usAVGO",
           "code": "AVGO",
           "name": "博通",
           "publishedPct": 3.49,
-          "finalWeight": 0.06396265267322583
+          "finalWeight": 0.06566690046789041
         },
         {
           "tq": "usASML",
           "code": "ASML",
           "name": "阿斯麦",
           "publishedPct": 2.85,
-          "finalWeight": 0.04107753412374209
+          "finalWeight": 0.044109002672121936
         }
       ]
     },
     "160717": {
       "status": "done",
-      "samples": 19,
+      "samples": 18,
       "reportDate": "",
       "availableStocks": 30,
       "totalStocks": 30,
@@ -1086,127 +1086,127 @@
           "simpleWeight": 0.0347165991902834
         }
       ],
-      "regressionR2": 0.2386669890403873,
-      "constrainedR2": -0.34528418786898296,
+      "regressionR2": 0.33156469158035606,
+      "constrainedR2": -0.038008700051740396,
       "constrainedWeights": [
         {
           "tq": "hk00939",
           "code": "00939",
           "name": "建设银行",
           "publishedPct": null,
-          "finalWeight": 0.05177325887992689
+          "finalWeight": 0.048006052231128
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": null,
-          "finalWeight": 0.025391996078596293
+          "finalWeight": 0.025330905093408344
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": null,
-          "finalWeight": 0.006123127906127903
+          "finalWeight": 0.018257508218217745
         },
         {
           "tq": "hk01398",
           "code": "01398",
           "name": "工商银行",
           "publishedPct": null,
-          "finalWeight": 0.030092674012543844
+          "finalWeight": 0.028834288729158355
         },
         {
           "tq": "hk00941",
           "code": "00941",
           "name": "中国移动",
           "publishedPct": null,
-          "finalWeight": 0.008055766410592975
+          "finalWeight": 0.01844773383443776
         },
         {
           "tq": "hk01810",
           "code": "01810",
           "name": "小米集团-W",
           "publishedPct": null,
-          "finalWeight": 0.005752648126320468
+          "finalWeight": 0.012628124455389583
         },
         {
           "tq": "hk03988",
           "code": "03988",
           "name": "中国银行",
           "publishedPct": null,
-          "finalWeight": 0.04376669459665789
+          "finalWeight": 0.07772218034804873
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": null,
-          "finalWeight": 0.10013019389614673
+          "finalWeight": 0.06576224219896666
         },
         {
           "tq": "hk00883",
           "code": "00883",
           "name": "中国海洋石油",
           "publishedPct": null,
-          "finalWeight": 0.08979232313168264
+          "finalWeight": 0.047799333853642
         },
         {
           "tq": "hk02318",
           "code": "02318",
           "name": "中国平安",
           "publishedPct": null,
-          "finalWeight": 0.016974380900294454
+          "finalWeight": 0.03238544154999813
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": 7.69,
-          "finalWeight": 0.025392028432894887
+          "finalWeight": 0.02533092074178798
         },
         {
           "tq": "hk00939",
           "code": "00939",
           "name": "建设银行",
           "publishedPct": 7.41,
-          "finalWeight": 0.0517732452878543
+          "finalWeight": 0.048006052991972886
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": 6.11,
-          "finalWeight": 0.006123138387327563
+          "finalWeight": 0.018257526535944143
         },
         {
           "tq": "hk01398",
           "code": "01398",
           "name": "工商银行",
           "publishedPct": 5.06,
-          "finalWeight": 0.03009266981942925
+          "finalWeight": 0.02883428945279892
         },
         {
           "tq": "hk00941",
           "code": "00941",
           "name": "中国移动",
           "publishedPct": 4.55,
-          "finalWeight": 0.0080557660574874
+          "finalWeight": 0.01844773418097288
         },
         {
           "tq": "hk01810",
           "code": "01810",
           "name": "小米集团-W",
           "publishedPct": 3.75,
-          "finalWeight": 0.005752642356615185
+          "finalWeight": 0.01262813653804949
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": 3.64,
-          "finalWeight": 0.10013014894994143
+          "finalWeight": 0.06576224757159199
         },
         {
           "tq": "hk00981",
@@ -1220,77 +1220,77 @@
           "code": "03988",
           "name": "中国银行",
           "publishedPct": 3.39,
-          "finalWeight": 0.043766697617612586
+          "finalWeight": 0.07772218381031591
         },
         {
           "tq": "hk02318",
           "code": "02318",
           "name": "中国平安",
           "publishedPct": 3.27,
-          "finalWeight": 0.016974371600777555
+          "finalWeight": 0.032385442756555485
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": 7.26,
-          "finalWeight": 0.025391994560363076
+          "finalWeight": 0.025330920628665682
         },
         {
           "tq": "hk00939",
           "code": "00939",
           "name": "建设银行",
           "publishedPct": 7.1,
-          "finalWeight": 0.0517732574352047
+          "finalWeight": 0.048006052884397264
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": 6.74,
-          "finalWeight": 0.006123086055094748
+          "finalWeight": 0.018257520488921545
         },
         {
           "tq": "hk01810",
           "code": "01810",
           "name": "小米集团-W",
           "publishedPct": 5.1,
-          "finalWeight": 0.0057526099414726105
+          "finalWeight": 0.012628128233218266
         },
         {
           "tq": "hk01398",
           "code": "01398",
           "name": "工商银行",
           "publishedPct": 4.98,
-          "finalWeight": 0.03009268312175409
+          "finalWeight": 0.02883428898709457
         },
         {
           "tq": "hk00941",
           "code": "00941",
           "name": "中国移动",
           "publishedPct": 4.34,
-          "finalWeight": 0.008055769629522164
+          "finalWeight": 0.018447733927040647
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": 4.02,
-          "finalWeight": 0.10013012495793228
+          "finalWeight": 0.06576223261391502
         },
         {
           "tq": "hk00883",
           "code": "00883",
           "name": "中国海洋石油",
           "publishedPct": 3.85,
-          "finalWeight": 0.08979233615322459
+          "finalWeight": 0.04779933616295261
         },
         {
           "tq": "hk02318",
           "code": "02318",
           "name": "中国平安",
           "publishedPct": 3.51,
-          "finalWeight": 0.01697436569660154
+          "finalWeight": 0.032385440981409386
         },
         {
           "tq": "hk01211",
@@ -1303,7 +1303,7 @@
     },
     "160924": {
       "status": "done",
-      "samples": 19,
+      "samples": 18,
       "reportDate": "",
       "availableStocks": 30,
       "totalStocks": 30,
@@ -1519,218 +1519,218 @@
           "simpleWeight": 0.028993746446844795
         }
       ],
-      "regressionR2": 0.2466588792384029,
-      "constrainedR2": -0.6583609286528904,
+      "regressionR2": 0.3647217680492043,
+      "constrainedR2": -0.18390823579876514,
       "constrainedWeights": [
         {
           "tq": "hk00005",
           "code": "00005",
           "name": "汇丰控股",
           "publishedPct": null,
-          "finalWeight": 0.002992216989769949
+          "finalWeight": 0.04075953595038183
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": null,
-          "finalWeight": 0.02501930205779786
+          "finalWeight": 0.031545807943689885
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": null,
-          "finalWeight": 0.025836387222997838
+          "finalWeight": 0.031571664067697784
         },
         {
           "tq": "hk00939",
           "code": "00939",
           "name": "建设银行",
           "publishedPct": null,
-          "finalWeight": 0.05090403171245662
+          "finalWeight": 0.040615931546261225
         },
         {
           "tq": "hk01299",
           "code": "01299",
           "name": "友邦保险",
           "publishedPct": null,
-          "finalWeight": 0.036996295896986525
+          "finalWeight": 0.03091226459117594
         },
         {
           "tq": "hk01398",
           "code": "01398",
           "name": "工商银行",
           "publishedPct": null,
-          "finalWeight": 0.03624178566094309
+          "finalWeight": 0.02713914655470991
         },
         {
           "tq": "hk00941",
           "code": "00941",
           "name": "中国移动",
           "publishedPct": null,
-          "finalWeight": 0.020439453348042157
+          "finalWeight": 0.019870548236095784
         },
         {
           "tq": "hk00388",
           "code": "00388",
           "name": "香港交易所",
           "publishedPct": null,
-          "finalWeight": 0.04775796121882872
+          "finalWeight": 0.03241196305691273
         },
         {
           "tq": "hk01810",
           "code": "01810",
           "name": "小米集团-W",
           "publishedPct": null,
-          "finalWeight": 0.009092114568144438
+          "finalWeight": 0.01817668739054709
         },
         {
           "tq": "hk03988",
           "code": "03988",
           "name": "中国银行",
           "publishedPct": null,
-          "finalWeight": 0.043181626193806354
+          "finalWeight": 0.07081508326250323
         },
         {
           "tq": "hk00005",
           "code": "00005",
           "name": "汇丰控股",
           "publishedPct": 8.31,
-          "finalWeight": 0.0029922379163759543
+          "finalWeight": 0.04075953600395804
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": 7.39,
-          "finalWeight": 0.025019338376967962
+          "finalWeight": 0.0315458099337873
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": 5.87,
-          "finalWeight": 0.02583642360332706
+          "finalWeight": 0.03157167144094946
         },
         {
           "tq": "hk00939",
           "code": "00939",
           "name": "建设银行",
           "publishedPct": 4.72,
-          "finalWeight": 0.050904023907643814
+          "finalWeight": 0.04061593216373902
         },
         {
           "tq": "hk01299",
           "code": "01299",
           "name": "友邦保险",
           "publishedPct": 4.57,
-          "finalWeight": 0.03699630674165534
+          "finalWeight": 0.030912271180700612
         },
         {
           "tq": "hk01398",
           "code": "01398",
           "name": "工商银行",
           "publishedPct": 3.22,
-          "finalWeight": 0.03624177808082934
+          "finalWeight": 0.02713914830615075
         },
         {
           "tq": "hk00941",
           "code": "00941",
           "name": "中国移动",
           "publishedPct": 2.88,
-          "finalWeight": 0.020439451438773036
+          "finalWeight": 0.019870548493372303
         },
         {
           "tq": "hk00388",
           "code": "00388",
           "name": "香港交易所",
           "publishedPct": 2.66,
-          "finalWeight": 0.04775797225370847
+          "finalWeight": 0.03241196774815203
         },
         {
           "tq": "hk01810",
           "code": "01810",
           "name": "小米集团-W",
           "publishedPct": 2.39,
-          "finalWeight": 0.009092123486669552
+          "finalWeight": 0.018176696039910258
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": 2.31,
-          "finalWeight": 0.09548983114260659
+          "finalWeight": 0.05508709165422312
         },
         {
           "tq": "hk00700",
           "code": "00700",
           "name": "腾讯控股",
           "publishedPct": 6.84,
-          "finalWeight": 0.02501932701648201
+          "finalWeight": 0.03154581813176312
         },
         {
           "tq": "hk00005",
           "code": "00005",
           "name": "汇丰控股",
           "publishedPct": 6.68,
-          "finalWeight": 0.0029922356875484875
+          "finalWeight": 0.040759541040483356
         },
         {
           "tq": "hk09988",
           "code": "09988",
           "name": "阿里巴巴-W",
           "publishedPct": 6.37,
-          "finalWeight": 0.025836377994321213
+          "finalWeight": 0.03157167862474686
         },
         {
           "tq": "hk01299",
           "code": "01299",
           "name": "友邦保险",
           "publishedPct": 4.97,
-          "finalWeight": 0.03699629176239781
+          "finalWeight": 0.03091227363417222
         },
         {
           "tq": "hk00939",
           "code": "00939",
           "name": "建设银行",
           "publishedPct": 4.5,
-          "finalWeight": 0.050904033477621013
+          "finalWeight": 0.04061593292186848
         },
         {
           "tq": "hk01810",
           "code": "01810",
           "name": "小米集团-W",
           "publishedPct": 3.23,
-          "finalWeight": 0.009092088767203016
+          "finalWeight": 0.018176696748175843
         },
         {
           "tq": "hk01398",
           "code": "01398",
           "name": "工商银行",
           "publishedPct": 3.14,
-          "finalWeight": 0.03624178938646368
+          "finalWeight": 0.02713914836685177
         },
         {
           "tq": "hk00941",
           "code": "00941",
           "name": "中国移动",
           "publishedPct": 2.74,
-          "finalWeight": 0.02043945496955599
+          "finalWeight": 0.01987054872825412
         },
         {
           "tq": "hk00388",
           "code": "00388",
           "name": "香港交易所",
           "publishedPct": 2.61,
-          "finalWeight": 0.04775795044545087
+          "finalWeight": 0.03241196907857296
         },
         {
           "tq": "hk03690",
           "code": "03690",
           "name": "美团-W",
           "publishedPct": 2.55,
-          "finalWeight": 0.0954897886746253
+          "finalWeight": 0.055087087160193
         }
       ]
     },
@@ -1952,22 +1952,22 @@
           "simpleWeight": 0.029925784055542255
         }
       ],
-      "regressionR2": 0.13017025166324114,
-      "constrainedR2": -0.4734542117228213,
+      "regressionR2": 0.13533986878162851,
+      "constrainedR2": -2.2346664304333235,
       "constrainedWeights": [
         {
           "tq": "sh601088",
           "code": "601088",
           "name": "中国神华",
           "publishedPct": null,
-          "finalWeight": 0.19681107145521265
+          "finalWeight": 0.01020669729417496
         },
         {
           "tq": "sh601225",
           "code": "601225",
           "name": "陕西煤业",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.0026018084927383043
         },
         {
           "tq": "sh600188",
@@ -1981,7 +1981,7 @@
           "code": "600256",
           "name": "广汇能源",
           "publishedPct": null,
-          "finalWeight": 0.16831273514229492
+          "finalWeight": 0.19911885476022134
         },
         {
           "tq": "sh601898",
@@ -1995,14 +1995,14 @@
           "code": "000983",
           "name": "山西焦煤",
           "publishedPct": null,
-          "finalWeight": 0.024313772870903975
+          "finalWeight": 0.04197053443013109
         },
         {
           "tq": "sh601699",
           "code": "601699",
           "name": "潞安环能",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.14580841062468525
         },
         {
           "tq": "sh601918",
@@ -2030,14 +2030,14 @@
           "code": "601088",
           "name": "中国神华",
           "publishedPct": 9.51,
-          "finalWeight": 0.1968110714414998
+          "finalWeight": 0.010206696222948428
         },
         {
           "tq": "sh601225",
           "code": "601225",
           "name": "陕西煤业",
           "publishedPct": 9.05,
-          "finalWeight": 0
+          "finalWeight": 0.002601791785584923
         },
         {
           "tq": "sh600188",
@@ -2058,21 +2058,21 @@
           "code": "600256",
           "name": "广汇能源",
           "publishedPct": 6.34,
-          "finalWeight": 0.16831273324080084
+          "finalWeight": 0.19911884126540902
         },
         {
           "tq": "sh601699",
           "code": "601699",
           "name": "潞安环能",
           "publishedPct": 4.9,
-          "finalWeight": 0
+          "finalWeight": 0.14580840715978285
         },
         {
           "tq": "sz000983",
           "code": "000983",
           "name": "山西焦煤",
           "publishedPct": 4.72,
-          "finalWeight": 0.024313772088173424
+          "finalWeight": 0.0419705308722398
         },
         {
           "tq": "sh600985",
@@ -2100,7 +2100,7 @@
           "code": "601088",
           "name": "中国神华",
           "publishedPct": 10.15,
-          "finalWeight": 0.1968110717332197
+          "finalWeight": 0.010206694370017321
         },
         {
           "tq": "sh600188",
@@ -2114,7 +2114,7 @@
           "code": "601225",
           "name": "陕西煤业",
           "publishedPct": 9.41,
-          "finalWeight": 0
+          "finalWeight": 0.002601792034923048
         },
         {
           "tq": "sh601898",
@@ -2128,14 +2128,14 @@
           "code": "000983",
           "name": "山西焦煤",
           "publishedPct": 5.17,
-          "finalWeight": 0.024313772027894802
+          "finalWeight": 0.0419705313476416
         },
         {
           "tq": "sh601699",
           "code": "601699",
           "name": "潞安环能",
           "publishedPct": 4.42,
-          "finalWeight": 0
+          "finalWeight": 0.1458084093395021
         },
         {
           "tq": "sh600348",
@@ -2169,7 +2169,7 @@
     },
     "161124": {
       "status": "done",
-      "samples": 19,
+      "samples": 18,
       "reportDate": "",
       "availableStocks": 30,
       "totalStocks": 30,
@@ -2385,15 +2385,15 @@
           "simpleWeight": 0.025477707006369428
         }
       ],
-      "regressionR2": 0.4354431688232998,
-      "constrainedR2": 0.03723228340771634,
+      "regressionR2": 0.379217308366949,
+      "constrainedR2": -0.46337748987208993,
       "constrainedWeights": [
         {
           "tq": "hk01138",
           "code": "01138",
           "name": "中远海能",
           "publishedPct": null,
-          "finalWeight": 0.02775656662409465
+          "finalWeight": 0.05459506425439815
         },
         {
           "tq": "hk03396",
@@ -2407,49 +2407,49 @@
           "code": "02162",
           "name": "康诺亚-B",
           "publishedPct": null,
-          "finalWeight": 0.03497199054041318
+          "finalWeight": 0.1500224278958662
         },
         {
           "tq": "hk01440",
           "code": "01440",
           "name": "应星控股",
           "publishedPct": null,
-          "finalWeight": 0.1301433290661512
+          "finalWeight": 0.206875389954832
         },
         {
           "tq": "hk03618",
           "code": "03618",
           "name": "重庆农村商业银行",
           "publishedPct": null,
-          "finalWeight": 0.0724491945268057
+          "finalWeight": 0.017108968445928907
         },
         {
           "tq": "hk09995",
           "code": "09995",
           "name": "荣昌生物",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.045410745032088314
         },
         {
           "tq": "hk02225",
           "code": "02225",
           "name": "今海医疗科技",
           "publishedPct": null,
-          "finalWeight": 0.19615249293563006
+          "finalWeight": 0
         },
         {
           "tq": "hk00177",
           "code": "00177",
           "name": "江苏宁沪高速公路",
           "publishedPct": null,
-          "finalWeight": 0.07152675639117163
+          "finalWeight": 0.059523572934830585
         },
         {
           "tq": "hk06031",
           "code": "06031",
           "name": "三一重工",
           "publishedPct": null,
-          "finalWeight": 0.005830498840997816
+          "finalWeight": 0.02968538448111917
         },
         {
           "tq": "hk02050",
@@ -2477,28 +2477,28 @@
           "code": "01138",
           "name": "中远海能",
           "publishedPct": 1.66,
-          "finalWeight": 0.027756578529476866
+          "finalWeight": 0.054595084259339635
         },
         {
           "tq": "hk02162",
           "code": "02162",
           "name": "康诺亚-B",
           "publishedPct": 1.53,
-          "finalWeight": 0.034971989951181545
+          "finalWeight": 0.15002242548438857
         },
         {
           "tq": "hk09969",
           "code": "09969",
           "name": "诺诚健华",
           "publishedPct": 1.39,
-          "finalWeight": 0.08138511446726619
+          "finalWeight": 0.026263227209116027
         },
         {
           "tq": "hk09995",
           "code": "09995",
           "name": "荣昌生物",
           "publishedPct": 1.36,
-          "finalWeight": 0
+          "finalWeight": 0.04541074450096018
         },
         {
           "tq": "hk00290",
@@ -2512,7 +2512,7 @@
           "code": "03618",
           "name": "重庆农村商业银行",
           "publishedPct": 1.27,
-          "finalWeight": 0.07244919519822862
+          "finalWeight": 0.017108970865057027
         },
         {
           "tq": "hk03931",
@@ -2554,28 +2554,28 @@
           "code": "01138",
           "name": "中远海能",
           "publishedPct": 1.93,
-          "finalWeight": 0.027756563603318476
+          "finalWeight": 0.054595057006309074
         },
         {
           "tq": "hk09995",
           "code": "09995",
           "name": "荣昌生物",
           "publishedPct": 1.45,
-          "finalWeight": 0
+          "finalWeight": 0.045410744862114646
         },
         {
           "tq": "hk03330",
           "code": "03330",
           "name": "灵宝黄金",
           "publishedPct": 1.4,
-          "finalWeight": 0.06301542351061257
+          "finalWeight": 0
         },
         {
           "tq": "hk09969",
           "code": "09969",
           "name": "诺诚健华",
           "publishedPct": 1.33,
-          "finalWeight": 0.08138511171373705
+          "finalWeight": 0.02626322616504998
         },
         {
           "tq": "hk03931",
@@ -2589,7 +2589,7 @@
           "code": "03618",
           "name": "重庆农村商业银行",
           "publishedPct": 1.26,
-          "finalWeight": 0.07244919410091456
+          "finalWeight": 0.017108966648601794
         },
         {
           "tq": "hk03393",
@@ -2811,211 +2811,211 @@
           "simpleWeight": 0.05024067388688327
         }
       ],
-      "regressionR2": 0.807815015529219,
-      "constrainedR2": 0.5148241392394209,
+      "regressionR2": 0.7840328735714346,
+      "constrainedR2": 0.5674046503620378,
       "constrainedWeights": [
         {
           "tq": "usMRNA",
           "code": "MRNA",
           "name": "Moderna Inc",
           "publishedPct": null,
-          "finalWeight": 0.060338205001591726
+          "finalWeight": 0.06668722380434737
         },
         {
           "tq": "usILMN",
           "code": "ILMN",
           "name": "Illumina Inc",
           "publishedPct": null,
-          "finalWeight": 0.006909321157833072
+          "finalWeight": 0.01725187464350717
         },
         {
           "tq": "usRVTY",
           "code": "RVTY",
           "name": "Revvity Inc",
           "publishedPct": null,
-          "finalWeight": 0.03784124619140211
+          "finalWeight": 0.03797859783217438
         },
         {
           "tq": "usA",
           "code": "A",
           "name": "安捷伦",
           "publishedPct": null,
-          "finalWeight": 0.05178333995248132
+          "finalWeight": 0.03677095891082698
         },
         {
           "tq": "usMTD",
           "code": "MTD",
           "name": "梅特勒-托利多",
           "publishedPct": null,
-          "finalWeight": 0.021490369007388262
+          "finalWeight": 0.037143596098331996
         },
         {
           "tq": "usISRG",
           "code": "ISRG",
           "name": "直觉外科",
           "publishedPct": null,
-          "finalWeight": 0.06967643862694442
+          "finalWeight": 0.057258443774657386
         },
         {
           "tq": "usTMO",
           "code": "TMO",
           "name": "赛默飞世尔科技",
           "publishedPct": null,
-          "finalWeight": 0.0443881384793031
+          "finalWeight": 0.04706285032876768
         },
         {
           "tq": "usWST",
           "code": "WST",
           "name": "西氏医药服务",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.010448227291173706
         },
         {
           "tq": "usVEEV",
           "code": "VEEV",
           "name": "Veeva Systems Inc-A",
           "publishedPct": null,
-          "finalWeight": 0.04705915125139831
+          "finalWeight": 0.03332871278509949
         },
         {
           "tq": "usWAT",
           "code": "WAT",
           "name": "沃特世",
           "publishedPct": null,
-          "finalWeight": 0.0322422981333617
+          "finalWeight": 0.034240291576892234
         },
         {
           "tq": "usMRNA",
           "code": "MRNA",
           "name": "Moderna Inc",
           "publishedPct": 2.34,
-          "finalWeight": 0.060338180235951826
+          "finalWeight": 0.06668721696663679
         },
         {
           "tq": "usCRL",
           "code": "CRL",
           "name": "查尔斯河",
           "publishedPct": 1.87,
-          "finalWeight": 0.02815164233507153
+          "finalWeight": 0.04360948549137576
         },
         {
           "tq": "usVRTX",
           "code": "VRTX",
           "name": "福泰制药",
           "publishedPct": 1.75,
-          "finalWeight": 0.07096040350379682
+          "finalWeight": 0.03592126194401348
         },
         {
           "tq": "usMTD",
           "code": "MTD",
           "name": "梅特勒-托利多",
           "publishedPct": 1.74,
-          "finalWeight": 0.02149036435072172
+          "finalWeight": 0.03714359493584099
         },
         {
           "tq": "usDVA",
           "code": "DVA",
           "name": "达维塔保健",
           "publishedPct": 1.72,
-          "finalWeight": 0.021554534960937965
+          "finalWeight": 0.02523483314048924
         },
         {
           "tq": "usABBV",
           "code": "ABBV",
           "name": "艾伯维",
           "publishedPct": 1.72,
-          "finalWeight": 0.03350962083952808
+          "finalWeight": 0.023134037792413693
         },
         {
           "tq": "usBIIB",
           "code": "BIIB",
           "name": "生化基因",
           "publishedPct": 1.71,
-          "finalWeight": 0.014675535191398914
+          "finalWeight": 0.0011114779886429468
         },
         {
           "tq": "usCAH",
           "code": "CAH",
           "name": "卡地纳健康",
           "publishedPct": 1.69,
-          "finalWeight": 0.04836713111390248
+          "finalWeight": 0.040114341743909494
         },
         {
           "tq": "usRVTY",
           "code": "RVTY",
           "name": "Revvity Inc",
           "publishedPct": 1.69,
-          "finalWeight": 0.037841237894213064
+          "finalWeight": 0.03797859573421467
         },
         {
           "tq": "usWST",
           "code": "WST",
           "name": "西氏医药服务",
           "publishedPct": 1.75,
-          "finalWeight": 0
+          "finalWeight": 0.010448227363093332
         },
         {
           "tq": "usMRK",
           "code": "MRK",
           "name": "默沙东",
           "publishedPct": 1.72,
-          "finalWeight": 0.03129400214031751
+          "finalWeight": 0.022288682441177946
         },
         {
           "tq": "usPFE",
           "code": "PFE",
           "name": "辉瑞",
           "publishedPct": 1.71,
-          "finalWeight": 0.033942878187085405
+          "finalWeight": 0.0315572092337245
         },
         {
           "tq": "usMTD",
           "code": "MTD",
           "name": "梅特勒-托利多",
           "publishedPct": 1.71,
-          "finalWeight": 0.021490367379086574
+          "finalWeight": 0.03714359634394881
         },
         {
           "tq": "usCI",
           "code": "CI",
           "name": "信诺",
           "publishedPct": 1.7,
-          "finalWeight": 0.01965588997061506
+          "finalWeight": 0.023062657985912376
         },
         {
           "tq": "usCRL",
           "code": "CRL",
           "name": "查尔斯河",
           "publishedPct": 1.7,
-          "finalWeight": 0.02815165392701174
+          "finalWeight": 0.04360949033058688
         },
         {
           "tq": "usHUM",
           "code": "HUM",
           "name": "哈门那",
           "publishedPct": 1.69,
-          "finalWeight": 0.010089706499797428
+          "finalWeight": 0.004331763696198373
         },
         {
           "tq": "usBMY",
           "code": "BMY",
           "name": "百时美施贵宝",
           "publishedPct": 1.68,
-          "finalWeight": 0.047012212415938504
+          "finalWeight": 0.047670401578809
         },
         {
           "tq": "usELV",
           "code": "ELV",
           "name": "Elevance Health Inc",
           "publishedPct": 1.68,
-          "finalWeight": 0.042451277552572275
+          "finalWeight": 0.04393259545324069
         },
         {
           "tq": "usJNJ",
           "code": "JNJ",
           "name": "强生",
           "publishedPct": 1.67,
-          "finalWeight": 0.057294853700349126
+          "finalWeight": 0.046849752789992295
         }
       ]
     },
@@ -3237,50 +3237,50 @@
           "simpleWeight": 0.028208440999138676
         }
       ],
-      "regressionR2": 0.34230171921719765,
-      "constrainedR2": 0.3500491628199054,
+      "regressionR2": 0.23228014069595593,
+      "constrainedR2": -0.3769646610204813,
       "constrainedWeights": [
         {
           "tq": "sh601899",
           "code": "601899",
           "name": "紫金矿业",
           "publishedPct": null,
-          "finalWeight": 0.037468384141971824
+          "finalWeight": 0
         },
         {
           "tq": "sh603993",
           "code": "603993",
           "name": "洛阳钼业",
           "publishedPct": null,
-          "finalWeight": 0.04443237217977108
+          "finalWeight": 0
         },
         {
           "tq": "sh601857",
           "code": "601857",
           "name": "中国石油",
           "publishedPct": null,
-          "finalWeight": 0.10920062064412235
+          "finalWeight": 0.12033395307011827
         },
         {
           "tq": "sh601088",
           "code": "601088",
           "name": "中国神华",
           "publishedPct": null,
-          "finalWeight": 0.03646932368821751
+          "finalWeight": 0.021329917420222777
         },
         {
           "tq": "sh601225",
           "code": "601225",
           "name": "陕西煤业",
           "publishedPct": null,
-          "finalWeight": 0.06335381569011249
+          "finalWeight": 0.11226389648175451
         },
         {
           "tq": "sh600176",
           "code": "600176",
           "name": "中国巨石",
           "publishedPct": null,
-          "finalWeight": 0.019045518655107195
+          "finalWeight": 0.035355321491748366
         },
         {
           "tq": "sh600111",
@@ -3294,42 +3294,42 @@
           "code": "600938",
           "name": "中国海油",
           "publishedPct": null,
-          "finalWeight": 0.03537000316262267
+          "finalWeight": 0
         },
         {
           "tq": "sh600028",
           "code": "600028",
           "name": "中国石化",
           "publishedPct": null,
-          "finalWeight": 0.018395362926910103
+          "finalWeight": 0.049216615630810145
         },
         {
           "tq": "sz002353",
           "code": "002353",
           "name": "杰瑞股份",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.027901236113439358
         },
         {
           "tq": "sh601899",
           "code": "601899",
           "name": "紫金矿业",
           "publishedPct": 13.22,
-          "finalWeight": 0.037468398103198575
+          "finalWeight": 0
         },
         {
           "tq": "sh600176",
           "code": "600176",
           "name": "中国巨石",
           "publishedPct": 5.2,
-          "finalWeight": 0.019045537000895146
+          "finalWeight": 0.035355371787996644
         },
         {
           "tq": "sh603993",
           "code": "603993",
           "name": "洛阳钼业",
           "publishedPct": 4.85,
-          "finalWeight": 0.044432400295462825
+          "finalWeight": 0
         },
         {
           "tq": "sh600111",
@@ -3343,21 +3343,21 @@
           "code": "601857",
           "name": "中国石油",
           "publishedPct": 3.84,
-          "finalWeight": 0.10920060647891688
+          "finalWeight": 0.12033396139140778
         },
         {
           "tq": "sh601088",
           "code": "601088",
           "name": "中国神华",
           "publishedPct": 3.79,
-          "finalWeight": 0.03646931179046598
+          "finalWeight": 0.02132991469814199
         },
         {
           "tq": "sz002353",
           "code": "002353",
           "name": "杰瑞股份",
           "publishedPct": 3.09,
-          "finalWeight": 0
+          "finalWeight": 0.027901249170656964
         },
         {
           "tq": "sh600549",
@@ -3371,7 +3371,7 @@
           "code": "601225",
           "name": "陕西煤业",
           "publishedPct": 2.81,
-          "finalWeight": 0.06335380928596791
+          "finalWeight": 0.11226389441927491
         },
         {
           "tq": "sz000657",
@@ -3385,28 +3385,28 @@
           "code": "601899",
           "name": "紫金矿业",
           "publishedPct": 15.67,
-          "finalWeight": 0.037468403872652795
+          "finalWeight": 0
         },
         {
           "tq": "sh601088",
           "code": "601088",
           "name": "中国神华",
           "publishedPct": 4.62,
-          "finalWeight": 0.03646931251768326
+          "finalWeight": 0.02132991562933139
         },
         {
           "tq": "sh603993",
           "code": "603993",
           "name": "洛阳钼业",
           "publishedPct": 4.38,
-          "finalWeight": 0.04443239207719052
+          "finalWeight": 0
         },
         {
           "tq": "sh601857",
           "code": "601857",
           "name": "中国石油",
           "publishedPct": 4.18,
-          "finalWeight": 0.1092006121357503
+          "finalWeight": 0.12033395906799457
         },
         {
           "tq": "sh600111",
@@ -3420,14 +3420,14 @@
           "code": "601225",
           "name": "陕西煤业",
           "publishedPct": 2.96,
-          "finalWeight": 0.06335381207413181
+          "finalWeight": 0.11226389435494104
         },
         {
           "tq": "sh600938",
           "code": "600938",
           "name": "中国海油",
           "publishedPct": 2.88,
-          "finalWeight": 0.035370003278848844
+          "finalWeight": 0
         },
         {
           "tq": "sh603799",
@@ -3448,7 +3448,7 @@
           "code": "002460",
           "name": "赣锋锂业",
           "publishedPct": 2.62,
-          "finalWeight": 0
+          "finalWeight": 0.062486899272161056
         }
       ]
     },
@@ -3670,22 +3670,22 @@
           "simpleWeight": 0.04300686664257317
         }
       ],
-      "regressionR2": 0.21640298565115634,
-      "constrainedR2": -0.5045096126516064,
+      "regressionR2": 0.19874710363428882,
+      "constrainedR2": -0.3638499689066865,
       "constrainedWeights": [
         {
           "tq": "sh600988",
           "code": "600988",
           "name": "赤峰黄金",
           "publishedPct": null,
-          "finalWeight": 0.16510898466540713
+          "finalWeight": 0
         },
         {
           "tq": "sz002714",
           "code": "002714",
           "name": "牧原股份",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.05424787552676844
         },
         {
           "tq": "sz301526",
@@ -3699,35 +3699,35 @@
           "code": "300498",
           "name": "温氏股份",
           "publishedPct": null,
-          "finalWeight": 0.040480658694541885
+          "finalWeight": 0.15645912432590342
         },
         {
           "tq": "sz002493",
           "code": "002493",
           "name": "荣盛石化",
           "publishedPct": null,
-          "finalWeight": 0.17871083104945928
+          "finalWeight": 0.29531446161409525
         },
         {
           "tq": "sz000301",
           "code": "000301",
           "name": "东方盛虹",
           "publishedPct": null,
-          "finalWeight": 0.10119419616071612
+          "finalWeight": 0.05186276050092821
         },
         {
           "tq": "sz000975",
           "code": "000975",
           "name": "山金国际",
           "publishedPct": null,
-          "finalWeight": 0.0024011267241140885
+          "finalWeight": 0
         },
         {
           "tq": "sz002648",
           "code": "002648",
           "name": "卫星化学",
           "publishedPct": null,
-          "finalWeight": 0.16575156186444265
+          "finalWeight": 0.10834723786521411
         },
         {
           "tq": "sh600176",
@@ -3762,7 +3762,7 @@
           "code": "600141",
           "name": "兴发集团",
           "publishedPct": 1.61,
-          "finalWeight": 0
+          "finalWeight": 0.06660484347568056
         },
         {
           "tq": "sh600497",
@@ -3825,7 +3825,7 @@
           "code": "002648",
           "name": "卫星化学",
           "publishedPct": 1.37,
-          "finalWeight": 0.1657515623621506
+          "finalWeight": 0.10834723724148401
         },
         {
           "tq": "sz002756",
@@ -3839,7 +3839,7 @@
           "code": "600989",
           "name": "宝丰能源",
           "publishedPct": 1.3,
-          "finalWeight": 0.08503204554734951
+          "finalWeight": 0
         },
         {
           "tq": "sh601212",
@@ -3874,14 +3874,14 @@
           "code": "600299",
           "name": "安迪苏",
           "publishedPct": 1.19,
-          "finalWeight": 0.06222015978083444
+          "finalWeight": 0.15881645944992598
         },
         {
           "tq": "sh600188",
           "code": "600188",
           "name": "兖矿能源",
           "publishedPct": 1.19,
-          "finalWeight": 0.03334887315098408
+          "finalWeight": 0
         }
       ]
     },
@@ -3889,7 +3889,7 @@
       "status": "done",
       "samples": 19,
       "reportDate": "",
-      "availableStocks": 26,
+      "availableStocks": 27,
       "totalStocks": 30,
       "simpleWeights": [
         {
@@ -3952,6 +3952,13 @@
           "tq": "sz000799",
           "code": "000799",
           "name": "酒鬼酒",
+          "publishedPct": null,
+          "simpleWeight": 0
+        },
+        {
+          "tq": "sh600779",
+          "code": "600779",
+          "name": "水井坊",
           "publishedPct": null,
           "simpleWeight": 0
         },
@@ -4075,22 +4082,22 @@
           "simpleWeight": 0.013720888246975989
         }
       ],
-      "regressionR2": 0.17591356828696614,
-      "constrainedR2": -0.26739637025287544,
+      "regressionR2": 0.10271245006417196,
+      "constrainedR2": -0.48364803593672345,
       "constrainedWeights": [
         {
           "tq": "sh600519",
           "code": "600519",
           "name": "贵州茅台",
           "publishedPct": null,
-          "finalWeight": 0.22366008623619443
+          "finalWeight": 0.2124693070756492
         },
         {
           "tq": "sh600809",
           "code": "600809",
           "name": "山西汾酒",
           "publishedPct": null,
-          "finalWeight": 0.005297415845661138
+          "finalWeight": 0.04304785448238173
         },
         {
           "tq": "sz000568",
@@ -4118,7 +4125,7 @@
           "code": "000596",
           "name": "古井贡酒",
           "publishedPct": null,
-          "finalWeight": 0.1043758803127981
+          "finalWeight": 0.07188059055362289
         },
         {
           "tq": "sh603369",
@@ -4132,7 +4139,7 @@
           "code": "603198",
           "name": "迎驾贡酒",
           "publishedPct": null,
-          "finalWeight": 0
+          "finalWeight": 0.005935459044079915
         },
         {
           "tq": "sz000799",
@@ -4142,18 +4149,25 @@
           "finalWeight": 0
         },
         {
+          "tq": "sh600779",
+          "code": "600779",
+          "name": "水井坊",
+          "publishedPct": null,
+          "finalWeight": 0
+        },
+        {
           "tq": "sh600519",
           "code": "600519",
           "name": "贵州茅台",
           "publishedPct": 17.28,
-          "finalWeight": 0.22366007255820544
+          "finalWeight": 0.21246932015021672
         },
         {
           "tq": "sh600809",
           "code": "600809",
           "name": "山西汾酒",
           "publishedPct": 15.19,
-          "finalWeight": 0.005297365868849061
+          "finalWeight": 0.0430479312509863
         },
         {
           "tq": "sz000568",
@@ -4181,7 +4195,7 @@
           "code": "000596",
           "name": "古井贡酒",
           "publishedPct": 4.86,
-          "finalWeight": 0.10437585748140592
+          "finalWeight": 0.0718806540989772
         },
         {
           "tq": "sh603369",
@@ -4195,7 +4209,7 @@
           "code": "603198",
           "name": "迎驾贡酒",
           "publishedPct": 2.72,
-          "finalWeight": 0
+          "finalWeight": 0.005935503841995511
         },
         {
           "tq": "sz000799",
@@ -4209,7 +4223,7 @@
           "code": "600519",
           "name": "贵州茅台",
           "publishedPct": 18.33,
-          "finalWeight": 0.2236600636074901
+          "finalWeight": 0.2124693366929551
         },
         {
           "tq": "sz000858",
@@ -4230,7 +4244,7 @@
           "code": "600809",
           "name": "山西汾酒",
           "publishedPct": 14.32,
-          "finalWeight": 0.005297379162065177
+          "finalWeight": 0.043047939886553324
         },
         {
           "tq": "sz002304",
@@ -4244,7 +4258,7 @@
           "code": "000596",
           "name": "古井贡酒",
           "publishedPct": 4.51,
-          "finalWeight": 0.10437587892733059
+          "finalWeight": 0.07188063673258492
         },
         {
           "tq": "sh603369",
@@ -4258,411 +4272,33 @@
           "code": "603198",
           "name": "迎驾贡酒",
           "publishedPct": 2.28,
-          "finalWeight": 0
+          "finalWeight": 0.005935466189997237
         }
       ]
     },
     "161831": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 3,
-      "totalStocks": 30,
-      "simpleWeights": [
-        {
-          "tq": "hk01810",
-          "code": "01810",
-          "name": "小米集团-W",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk01810",
-          "code": "01810",
-          "name": "小米集团-W",
-          "publishedPct": 4.01,
-          "simpleWeight": 0.4252386002120891
-        },
-        {
-          "tq": "hk01810",
-          "code": "01810",
-          "name": "小米集团-W",
-          "publishedPct": 5.42,
-          "simpleWeight": 0.574761399787911
-        }
-      ],
-      "regressionR2": 0.023536816412303097,
-      "constrainedR2": -6.66047339660904,
-      "constrainedWeights": [
-        {
-          "tq": "hk01810",
-          "code": "01810",
-          "name": "小米集团-W",
-          "publishedPct": null,
-          "finalWeight": 0.33333334612053017
-        },
-        {
-          "tq": "hk01810",
-          "code": "01810",
-          "name": "小米集团-W",
-          "publishedPct": 4.01,
-          "finalWeight": 0.33333331694764273
-        },
-        {
-          "tq": "hk01810",
-          "code": "01810",
-          "name": "小米集团-W",
-          "publishedPct": 5.42,
-          "finalWeight": 0.3333333369318272
-        }
-      ]
+      "status": "failed"
     },
     "164705": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 3,
-      "totalStocks": 30,
-      "simpleWeights": [
-        {
-          "tq": "hk00005",
-          "code": "00005",
-          "name": "汇丰控股",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk00005",
-          "code": "00005",
-          "name": "汇丰控股",
-          "publishedPct": 8.53,
-          "simpleWeight": 0.5426208651399491
-        },
-        {
-          "tq": "hk00005",
-          "code": "00005",
-          "name": "汇丰控股",
-          "publishedPct": 7.19,
-          "simpleWeight": 0.45737913486005094
-        }
-      ],
-      "regressionR2": 0.02021125894385556,
-      "constrainedR2": -3.3042223067584606,
-      "constrainedWeights": [
-        {
-          "tq": "hk00005",
-          "code": "00005",
-          "name": "汇丰控股",
-          "publishedPct": null,
-          "finalWeight": 0.33333333424532546
-        },
-        {
-          "tq": "hk00005",
-          "code": "00005",
-          "name": "汇丰控股",
-          "publishedPct": 8.53,
-          "finalWeight": 0.33333333185919806
-        },
-        {
-          "tq": "hk00005",
-          "code": "00005",
-          "name": "汇丰控股",
-          "publishedPct": 7.19,
-          "finalWeight": 0.33333333389547637
-        }
-      ]
+      "status": "failed"
     },
     "501021": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 4,
-      "totalStocks": 30,
-      "simpleWeights": [
-        {
-          "tq": "hk01801",
-          "code": "01801",
-          "name": "信达生物",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk01308",
-          "code": "01308",
-          "name": "海丰国际",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk01801",
-          "code": "01801",
-          "name": "信达生物",
-          "publishedPct": 2.92,
-          "simpleWeight": 0.503448275862069
-        },
-        {
-          "tq": "hk01801",
-          "code": "01801",
-          "name": "信达生物",
-          "publishedPct": 2.88,
-          "simpleWeight": 0.496551724137931
-        }
-      ],
-      "regressionR2": 0.04431831843433631,
-      "constrainedR2": -3.686731847303954,
-      "constrainedWeights": [
-        {
-          "tq": "hk01801",
-          "code": "01801",
-          "name": "信达生物",
-          "publishedPct": null,
-          "finalWeight": 0.33333334776724133
-        },
-        {
-          "tq": "hk01308",
-          "code": "01308",
-          "name": "海丰国际",
-          "publishedPct": null,
-          "finalWeight": 0
-        },
-        {
-          "tq": "hk01801",
-          "code": "01801",
-          "name": "信达生物",
-          "publishedPct": 2.92,
-          "finalWeight": 0.3333333213076785
-        },
-        {
-          "tq": "hk01801",
-          "code": "01801",
-          "name": "信达生物",
-          "publishedPct": 2.88,
-          "finalWeight": 0.33333333092508016
-        }
-      ]
+      "status": "failed"
     },
     "501025": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 3,
-      "totalStocks": 30,
-      "simpleWeights": [
-        {
-          "tq": "hk01288",
-          "code": "01288",
-          "name": "农业银行",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk01288",
-          "code": "01288",
-          "name": "农业银行",
-          "publishedPct": 7.47,
-          "simpleWeight": 0.5413043478260869
-        },
-        {
-          "tq": "hk01288",
-          "code": "01288",
-          "name": "农业银行",
-          "publishedPct": 6.33,
-          "simpleWeight": 0.458695652173913
-        }
-      ],
-      "regressionR2": 0.005482643757524941,
-      "constrainedR2": -0.057118620913615414,
-      "constrainedWeights": [
-        {
-          "tq": "hk01288",
-          "code": "01288",
-          "name": "农业银行",
-          "publishedPct": null,
-          "finalWeight": 0
-        },
-        {
-          "tq": "hk01288",
-          "code": "01288",
-          "name": "农业银行",
-          "publishedPct": 7.47,
-          "finalWeight": 0
-        },
-        {
-          "tq": "hk01288",
-          "code": "01288",
-          "name": "农业银行",
-          "publishedPct": 6.33,
-          "finalWeight": 0
-        }
-      ]
+      "status": "failed"
     },
     "501301": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 4,
-      "totalStocks": 40,
-      "simpleWeights": [
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": 14.72,
-          "simpleWeight": 0.38675775091960063
-        },
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": 13.9,
-          "simpleWeight": 0.3652128218602207
-        },
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": 9.44,
-          "simpleWeight": 0.24802942722017865
-        }
-      ],
-      "regressionR2": 0.07143054506750712,
-      "constrainedR2": -5.082406664268696,
-      "constrainedWeights": [
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": null,
-          "finalWeight": 0.2499999812085168
-        },
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": 14.72,
-          "finalWeight": 0.2500000101304779
-        },
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": 13.9,
-          "finalWeight": 0.2500000104340833
-        },
-        {
-          "tq": "hk00700",
-          "code": "00700",
-          "name": "腾讯控股",
-          "publishedPct": 9.44,
-          "finalWeight": 0.24999999822692195
-        }
-      ]
+      "status": "failed"
     },
     "501302": {
       "status": "failed"
     },
     "501303": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 3,
-      "totalStocks": 30,
-      "simpleWeights": [
-        {
-          "tq": "hk00300",
-          "code": "00300",
-          "name": "美的集团",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk00300",
-          "code": "00300",
-          "name": "美的集团",
-          "publishedPct": 1.35,
-          "simpleWeight": 0.5018587360594795
-        },
-        {
-          "tq": "hk00300",
-          "code": "00300",
-          "name": "美的集团",
-          "publishedPct": 1.34,
-          "simpleWeight": 0.4981412639405204
-        }
-      ],
-      "regressionR2": 0.0008151084434492306,
-      "constrainedR2": -0.6528889747487578,
-      "constrainedWeights": [
-        {
-          "tq": "hk00300",
-          "code": "00300",
-          "name": "美的集团",
-          "publishedPct": null,
-          "finalWeight": 0.33333332713465186
-        },
-        {
-          "tq": "hk00300",
-          "code": "00300",
-          "name": "美的集团",
-          "publishedPct": 1.35,
-          "finalWeight": 0.333333335040142
-        },
-        {
-          "tq": "hk00300",
-          "code": "00300",
-          "name": "美的集团",
-          "publishedPct": 1.34,
-          "finalWeight": 0.3333333378252061
-        }
-      ]
+      "status": "failed"
     },
     "501305": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 2,
-      "totalStocks": 20,
-      "simpleWeights": [
-        {
-          "tq": "hk02343",
-          "code": "02343",
-          "name": "太平洋航运",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk02343",
-          "code": "02343",
-          "name": "太平洋航运",
-          "publishedPct": 3.59,
-          "simpleWeight": 1
-        }
-      ],
-      "regressionR2": 0.0000032165100054548645,
-      "constrainedR2": -0.010524954516621499,
-      "constrainedWeights": [
-        {
-          "tq": "hk02343",
-          "code": "02343",
-          "name": "太平洋航运",
-          "publishedPct": null,
-          "finalWeight": 0
-        },
-        {
-          "tq": "hk02343",
-          "code": "02343",
-          "name": "太平洋航运",
-          "publishedPct": 3.59,
-          "finalWeight": 0
-        }
-      ]
+      "status": "failed"
     },
     "501306": {
       "status": "failed"
@@ -4671,101 +4307,7 @@
       "status": "failed"
     },
     "501310": {
-      "status": "done",
-      "samples": 19,
-      "reportDate": "",
-      "availableStocks": 6,
-      "totalStocks": 30,
-      "simpleWeights": [
-        {
-          "tq": "hk00267",
-          "code": "00267",
-          "name": "中信股份",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk01109",
-          "code": "01109",
-          "name": "华润置地",
-          "publishedPct": null,
-          "simpleWeight": 0
-        },
-        {
-          "tq": "hk01109",
-          "code": "01109",
-          "name": "华润置地",
-          "publishedPct": 3.29,
-          "simpleWeight": 0.2606973058637084
-        },
-        {
-          "tq": "hk00267",
-          "code": "00267",
-          "name": "中信股份",
-          "publishedPct": 3.18,
-          "simpleWeight": 0.2519809825673534
-        },
-        {
-          "tq": "hk00267",
-          "code": "00267",
-          "name": "中信股份",
-          "publishedPct": 3.25,
-          "simpleWeight": 0.2575277337559429
-        },
-        {
-          "tq": "hk01109",
-          "code": "01109",
-          "name": "华润置地",
-          "publishedPct": 2.9,
-          "simpleWeight": 0.2297939778129952
-        }
-      ],
-      "regressionR2": 0.09574887620803474,
-      "constrainedR2": -33.99215282195847,
-      "constrainedWeights": [
-        {
-          "tq": "hk00267",
-          "code": "00267",
-          "name": "中信股份",
-          "publishedPct": null,
-          "finalWeight": 0
-        },
-        {
-          "tq": "hk01109",
-          "code": "01109",
-          "name": "华润置地",
-          "publishedPct": null,
-          "finalWeight": 0.33333334880359244
-        },
-        {
-          "tq": "hk01109",
-          "code": "01109",
-          "name": "华润置地",
-          "publishedPct": 3.29,
-          "finalWeight": 0.333333317620461
-        },
-        {
-          "tq": "hk00267",
-          "code": "00267",
-          "name": "中信股份",
-          "publishedPct": 3.18,
-          "finalWeight": 0
-        },
-        {
-          "tq": "hk00267",
-          "code": "00267",
-          "name": "中信股份",
-          "publishedPct": 3.25,
-          "finalWeight": 0
-        },
-        {
-          "tq": "hk01109",
-          "code": "01109",
-          "name": "华润置地",
-          "publishedPct": 2.9,
-          "finalWeight": 0.3333333335759465
-        }
-      ]
+      "status": "failed"
     },
     "501311": {
       "status": "failed"
